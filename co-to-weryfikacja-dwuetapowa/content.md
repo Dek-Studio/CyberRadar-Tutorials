@@ -1,5 +1,8 @@
 # Weryfikacja dwuetapowa – dodatkowa ochrona konta
 
+**Poziom trudności:**  
+<span class="tutorial-difficulty-medium">Średni</span>
+
 Weryfikacja dwuetapowa to dodatkowe zabezpieczenie konta w Internecie. Podczas logowania potwierdzasz swoją tożsamość na dwa sposoby. Dzięki temu samo poznanie hasła przez inną osobę nie wystarczy, aby łatwo zalogowała się na Twoje konto.
 
 ## Jak działa weryfikacja dwuetapowa?

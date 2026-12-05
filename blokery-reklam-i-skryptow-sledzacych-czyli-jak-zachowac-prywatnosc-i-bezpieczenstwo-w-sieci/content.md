@@ -1,6 +1,6 @@
 # Blokery reklam i skryptów śledzących, czyli jak zachować prywatność i bezpieczeństwo w sieci?
 
-**Poziom trudność:**  
+**Poziom trudności:**  
 <span class="tutorial-difficulty-easy">Łatwy</span>
 
 Wchodząc na dowolną stronę internetową, nie widzisz setek skryptów, które w tle próbują Cię profilować, śledzić każdy ruch myszą i wpychać nachalne reklamy. Są one jednak dużym zagrożeniem dla Twojej prywatności. Proces zapobiegania temu opiszemy w poniższym dokumencie.

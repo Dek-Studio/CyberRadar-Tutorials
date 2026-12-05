@@ -1,6 +1,6 @@
 # Jakiego VPN-a wybrać?
 
-**Poziom trudność:**  
+**Poziom trudności:**  
 <span class="tutorial-difficulty-medium">Średni</span>
 
 ## Co to VPN, i czy go potrzebujesz?

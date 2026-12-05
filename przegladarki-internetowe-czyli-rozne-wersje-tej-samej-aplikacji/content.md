@@ -1,6 +1,6 @@
 # Przeglądarki internetowe, czyli różne wersje tej samej aplikacji
 
-**Poziom trudność:**  
+**Poziom trudności:**  
 <span class="tutorial-difficulty-medium">Średni</span>
 
 Większość ludzi żyje w przekonaniu, że wybór przeglądarek jest ogromny: Chrome, Edge, Brave, Vivaldi, Opera, Firefox, czy Safari. Prawda jest jednak brutalna, poza Safari i Firefoxem wraz z jego wersjami, cały rynek przeglądarek bazuje na jednym silniku autorstwa Google - Chromium. Prowadzi to do tego, że Google ma prawie pełną kontrolę nad większością przeglądarek. By osadzić to jakoś w fizycznym świecie, to trochę jakby odwiedzić salon samochodowy, wybierać pomiędzy różnymi markami i modelami, tyle że każdy samochód ma silnik jednego producenta, który to ma do niego kluczyki i może zbierać dokładne dane o każdej Twojej trasie, co zresztą nierzadko robi.

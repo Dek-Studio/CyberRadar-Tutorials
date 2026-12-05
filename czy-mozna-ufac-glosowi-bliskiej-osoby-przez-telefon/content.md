@@ -1,5 +1,8 @@
 # Czy można ufać głosowi bliskiej osoby przez telefon?
 
+**Poziom trudności:**  
+<span class="tutorial-difficulty-medium">Średni</span>
+
 Wyobraź sobie, że dzwoni do Ciebie syn, córka, wnuk lub inna bliska osoba. Słyszysz znajomy głos, który brzmi bardzo naturalnie. Osoba mówi, że ma problem, potrzebuje pieniędzy i prosi, żebyś natychmiast wykonał przelew lub podał kod BLIK. Czy możesz mieć pewność, że to naprawdę ona? Niestety nie. Obecnie oszuści mogą wykorzystywać sztuczną inteligencję do naśladowania głosu innych osób. Takie nagranie może brzmieć bardzo przekonująco, nawet jeśli zostało stworzone na podstawie krótkiego fragmentu prawdziwego głosu. Sam znajomy głos nie jest już wystarczającym dowodem, że rozmawiamy z właściwą osobą. W tym poradniku wyjaśnimy, jak działają oszustwa z wykorzystaniem podrobionego głosu, jak je rozpoznać i co zrobić, aby nie stracić pieniędzy.
 
 ## 1. Jak oszuści potrafią podrobić głos?
